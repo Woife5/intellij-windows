@@ -2,7 +2,7 @@
   "name": "Windows ME",
   "author": "Wolfgang",
   "dark": false,
-  "editorScheme": "/colorSchemes/windowsClassic.xml",
+  "editorScheme": "/colorSchemes/windowsMe.xml",
 
   "colors": {
     "classicButtonFace":       "#ccc9c2",
@@ -13,7 +13,8 @@
     "classicWindowBg":         "#ffffff",
     "classicDesktop":          "#008080",
     "classicText":             "#000000",
-    "classicTextDisabled":     "#808080",
+    "classicTextDisabled":     "#666666",
+    "classicTextMuted":        "#404040",
     "classicTitlebar":         "#0a246a",
     "classicTitlebarInactive": "#808080",
     "classicTitleText":        "#ffffff",
@@ -40,6 +41,8 @@
   },
 
   "ui": {
+    "grayFilter": "-5,-20,100",
+
     "*": {
       "background":                   "classicButtonFace",
       "foreground":                   "classicText",
@@ -52,7 +55,9 @@
       "inactiveBackground":           "classicButtonFace",
       "inactiveForeground":           "classicTextDisabled",
       "borderColor":                  "classicButtonShadow",
-      "separatorColor":               "classicButtonShadow"
+      "separatorColor":               "classicButtonShadow",
+      "infoForeground":               "classicTextMuted",
+      "shortcutForeground":           "classicTextMuted"
     },
 
     "ActionButton": {
@@ -86,12 +91,15 @@
       "selectionForeground":          "classicSelectionText",
       "disabledBackground":           "classicButtonFace",
       "ArrowButton.background":       "classicButtonFace",
-      "ArrowButton.nonEditableBackground": "classicButtonFace"
+      "ArrowButton.nonEditableBackground": "classicButtonFace",
+      "ArrowButton.iconColor":        "classicText",
+      "ArrowButton.disabledIconColor": "classicTextDisabled"
     },
 
     "CompletionPopup": {
       "selectionBackground":          "#d9e3f2",
-      "selectionInactiveBackground":  "#d9e3f2"
+      "selectionInactiveBackground":  "#d9e3f2",
+      "matchForeground":              "classicTitlebar"
     },
 
     "Component": {
@@ -101,7 +109,10 @@
       "errorFocusColor":              "classicError",
       "inactiveErrorFocusColor":      "classicMaroon",
       "warningFocusColor":            "classicWarn",
-      "inactiveWarningFocusColor":    "classicWarn"
+      "inactiveWarningFocusColor":    "classicWarn",
+      "iconColor":                    "classicTextMuted",
+      "hoverIconColor":               "classicText",
+      "infoForeground":               "classicTextMuted"
     },
 
     "EditorPane": {
@@ -140,7 +151,9 @@
       "selectionBackground":          "classicSelection",
       "selectionForeground":          "classicSelectionText",
       "selectionInactiveBackground":  "classicButtonLight",
-      "selectionInactiveForeground":  "classicText"
+      "selectionInactiveForeground":  "classicText",
+      "hoverBackground":              "classicButtonLight",
+      "hoverInactiveBackground":      "classicButtonLight"
     },
 
     "MainToolbar": {
@@ -148,7 +161,9 @@
       "foreground":                   "classicText",
       "Dropdown.background":          "classicButtonFace",
       "Dropdown.hoverBackground":     "classicButtonLight",
-      "Icon.hoverBackground":         "classicButtonLight"
+      "Icon.hoverBackground":         "classicButtonLight",
+      "inactiveBackground":           "classicButtonFace",
+      "separatorColor":               "classicButtonShadow"
     },
 
     "Menu": {
@@ -187,12 +202,16 @@
       "errorBackground":              "classicDiffDeleteBg",
       "errorForeground":              "classicText",
       "errorBorderColor":             "classicError",
-      "warningBackground":            "classicDiffChangeBg",
-      "warningForeground":            "classicText",
-      "warningBorderColor":           "classicWarn",
-      "informativeBackground":        "#d9e3f2",
-      "informativeForeground":        "classicText",
-      "informativeBorderColor":       "classicTitlebar"
+      "linkForeground":               "classicBlueLink",
+      "ToolWindow.errorBackground":   "classicDiffDeleteBg",
+      "ToolWindow.errorForeground":   "classicText",
+      "ToolWindow.errorBorderColor":  "classicError",
+      "ToolWindow.warningBackground": "classicDiffChangeBg",
+      "ToolWindow.warningForeground": "classicText",
+      "ToolWindow.warningBorderColor": "classicWarn",
+      "ToolWindow.informativeBackground": "#d9e3f2",
+      "ToolWindow.informativeForeground": "classicText",
+      "ToolWindow.informativeBorderColor": "classicTitlebar"
     },
 
     "Panel": {
@@ -217,12 +236,14 @@
     },
 
     "Popup": {
+      "separatorForeground":         "classicTextDisabled",
       "background":                   "classicMenuBg",
       "foreground":                   "classicText",
       "borderColor":                  "classicButtonDark",
-      "Header.background":            "classicButtonFace",
-      "Header.foreground":            "classicText",
-      "Toolbar.background":           "classicButtonFace"
+      "Toolbar.background":           "classicButtonFace",
+      "Header.activeBackground":      "classicButtonFace",
+      "Header.inactiveBackground":    "classicButtonFace",
+      "Advertiser.foreground":        "classicTextMuted"
     },
 
     "ProgressBar": {
@@ -238,10 +259,10 @@
 
     "ScrollBar": {
       "background":                   "classicScrollbar",
-      "Mac.hoverThumbColor":          "classicButtonShadow",
-      "Mac.thumbColor":               "classicScrollThumb",
+      "Mac.hoverThumbColor":          "classicButtonDark",
+      "Mac.thumbColor":               "classicButtonShadow",
       "Mac.trackColor":               "classicScrollbar",
-      "thumbColor":                   "classicScrollThumb",
+      "thumbColor":                   "classicButtonShadow",
       "thumbBorderColor":             "classicButtonDark",
       "trackColor":                   "classicScrollbar"
     },
@@ -251,7 +272,10 @@
       "foreground":                   "classicText",
       "Header.background":            "classicButtonFace",
       "Tab.selectedBackground":       "classicButtonFace",
-      "Tab.selectedForeground":       "classicText"
+      "Tab.selectedForeground":       "classicText",
+      "SearchField.background":       "classicWindowBg",
+      "List.settingsBackground":      "classicMenuBg",
+      "Advertiser.foreground":        "classicTextMuted"
     },
 
     "Separator": {
@@ -273,17 +297,26 @@
       "foreground":                   "classicText",
       "hoverColor":                   "classicButtonLight",
       "underlineColor":               "classicTitlebar",
-      "contentAreaColor":             "classicButtonShadow"
+      "contentAreaColor":             "classicButtonFace"
     },
 
+    "Label.disabledText": "classicTextDisabled",
+    "Button.disabledText": "classicTextDisabled",
+    "textInactiveText": "classicTextDisabled",
+
     "Table": {
+      "lightSelectionBackground":    "classicButtonLight",
       "background":                   "classicWindowBg",
       "foreground":                   "classicText",
       "selectionBackground":          "classicSelection",
       "selectionForeground":          "classicSelectionText",
       "stripeColor":                  "classicButtonLight",
       "sortIconColor":                "classicText",
-      "gridColor":                    "classicButtonShadow"
+      "gridColor":                    "classicButtonShadow",
+      "selectionInactiveBackground":  "classicButtonLight",
+      "selectionInactiveForeground":  "classicText",
+      "hoverBackground":              "classicButtonLight",
+      "hoverInactiveBackground":      "classicButtonLight"
     },
 
     "TextField": {
@@ -322,8 +355,8 @@
       "background":                   "classicButtonFace",
       "Button.foreground":            "classicText",
       "Button.hoverBackground":       "classicButtonLight",
-      "Button.selectedBackground":    "classicButtonShadow",
-      "Button.selectedForeground":    "classicText",
+      "Button.selectedBackground":    "classicSelection",
+      "Button.selectedForeground":    "classicSelectionText",
       "Header.background":            "classicButtonFace",
       "Header.borderColor":           "classicButtonShadow",
       "Header.inactiveBackground":    "classicButtonFace",
@@ -341,14 +374,16 @@
       "selectionInactiveBackground":  "classicButtonLight",
       "rowHeight":                    20,
       "hash":                         "classicButtonShadow",
-      "modifiedItemForeground":       "classicTitlebar"
+      "modifiedItemForeground":       "classicTitlebar",
+      "hoverBackground":              "classicButtonLight",
+      "hoverInactiveBackground":      "classicButtonLight"
     },
 
     "VersionControl": {
-      "FileHistory.Commit.selectedBackground": "classicSelection",
       "Log.Commit.currentBranchBackground":    "classicButtonLight",
       "RefLabel.backgroundBase":               "classicTitlebar",
-      "RefLabel.backgroundBrightness":         0.1
+      "RefLabel.backgroundBrightness":         0.1,
+      "FileHistory.Commit.selectedBranchBackground": "classicButtonLight"
     },
 
     "WelcomeScreen": {
@@ -361,6 +396,81 @@
       "Projects.background":          "classicButtonFace",
       "Projects.selectionBackground": "classicSelection",
       "Projects.selectionForeground": "classicSelectionText"
+    },
+
+    "Banner": {
+      "errorBackground":             "classicDiffDeleteBg",
+      "errorBorderColor":            "classicError",
+      "warningBackground":           "classicDiffChangeBg",
+      "warningBorderColor":          "classicWarn",
+      "successBackground":           "classicDiffAddBg",
+      "successBorderColor":          "classicGreen",
+      "infoBackground":              "#d9e3f2",
+      "infoBorderColor":             "classicTitlebar"
+    },
+
+    "Editor": {
+      "SearchField.background":      "classicWindowBg"
+    },
+
+    "FormattedTextField": {
+      "background":                  "classicWindowBg"
+    },
+
+    "PasswordField": {
+      "background":                  "classicWindowBg"
+    },
+
+    "RunWidget": {
+      "foreground":                  "classicText",
+      "iconColor":                   "classicText"
+    },
+
+    "RecentProject": {
+      "Color1.MainToolbarGradientStart": "classicButtonFace",
+      "Color2.MainToolbarGradientStart": "classicButtonFace",
+      "Color3.MainToolbarGradientStart": "classicButtonFace",
+      "Color4.MainToolbarGradientStart": "classicButtonFace",
+      "Color5.MainToolbarGradientStart": "classicButtonFace",
+      "Color6.MainToolbarGradientStart": "classicButtonFace",
+      "Color7.MainToolbarGradientStart": "classicButtonFace",
+      "Color8.MainToolbarGradientStart": "classicButtonFace",
+      "Color9.MainToolbarGradientStart": "classicButtonFace"
+    },
+
+    "SearchMatch": {
+      "startBackground":             "#ffff80",
+      "endBackground":               "#ffff80"
+    },
+
+    "SegmentedButton": {
+      "selectedButtonColor":         "classicWindowBg",
+      "focusedSelectedButtonColor":  "classicWindowBg",
+      "selectedStartBorderColor":    "classicButtonDark",
+      "selectedEndBorderColor":      "classicButtonDark"
+    },
+
+    "ToggleButton": {
+      "onBackground":                "classicTitlebar",
+      "onForeground":                "classicTitleText",
+      "offBackground":               "classicButtonLight",
+      "offForeground":               "classicText",
+      "borderColor":                 "classicButtonDark",
+      "buttonColor":                 "classicButtonFace"
+    }
+  },
+
+  "icons": {
+    "ColorPalette": {
+      "Checkbox.Background.Default":  "#ffffff",
+      "Checkbox.Border.Default":      "#404040",
+      "Checkbox.Foreground.Selected": "#000000",
+      "Checkbox.Background.Selected": "#ffffff",
+      "Checkbox.Border.Selected":     "#404040",
+      "Checkbox.Focus.Wide":          "#0a246a",
+      "Checkbox.Foreground.Disabled": "#666666",
+      "Checkbox.Background.Disabled": "#ccc9c2",
+      "Checkbox.Border.Disabled":     "#808080"
     }
   }
 }

@@ -34,25 +34,25 @@
     <option name="WHITESPACES"                    value="bdbcb9"/>
 
     <!-- Folding -->
-    <option name="FOLDED_TEXT_BORDER_COLOR"       value="c5ccc0"/>
+    <option name="FOLDED_TEXT_BORDER_COLOR"       value="aca899"/>
 
     <!-- Matching braces highlight -->
     <option name="MATCHED_BRACES_INDENT_GUIDE_COLOR" value="c1e0ff"/>
 
     <!-- VCS line markers in gutter -->
-    <option name="ADDED_LINES_COLOR"             value="8fc58a"/>
-    <option name="MODIFIED_LINES_COLOR"          value="8facf1"/>
-    <option name="DELETED_LINES_COLOR"           value="777a89"/>
-    <option name="IGNORED_ADDED_LINES_BORDER_COLOR"    value="8fc58a"/>
-    <option name="IGNORED_MODIFIED_LINES_BORDER_COLOR" value="8facf1"/>
-    <option name="IGNORED_DELETED_LINES_BORDER_COLOR"  value="777a89"/>
+    <option name="ADDED_LINES_COLOR"             value="5fae58"/>
+    <option name="MODIFIED_LINES_COLOR"          value="5b86e5"/>
+    <option name="DELETED_LINES_COLOR"           value="e53227"/>
+    <option name="IGNORED_ADDED_LINES_BORDER_COLOR"    value="5fae58"/>
+    <option name="IGNORED_MODIFIED_LINES_BORDER_COLOR" value="5b86e5"/>
+    <option name="IGNORED_DELETED_LINES_BORDER_COLOR"  value="e53227"/>
 
     <!-- Scrollbar annotations (file status) -->
-    <option name="FILESTATUS_ADDED"              value="8fc58a"/>
-    <option name="FILESTATUS_COPIED"             value="8facf1"/>
-    <option name="FILESTATUS_DELETED"            value="777a89"/>
-    <option name="FILESTATUS_MODIFIED"           value="8facf1"/>
-    <option name="FILESTATUS_MERGED"             value="c586c0"/>
+    <option name="FILESTATUS_ADDED"              value="1a7f1a"/>
+    <option name="FILESTATUS_COPIED"             value="2157d7"/>
+    <option name="FILESTATUS_DELETED"            value="6b6e7d"/>
+    <option name="FILESTATUS_MODIFIED"           value="2157d7"/>
+    <option name="FILESTATUS_MERGED"             value="9b4f96"/>
 
     <!-- Scrollbar Mac -->
     <option name="ScrollBar.Mac.thumbColor"      value="bdbcb9BE"/>
@@ -317,13 +317,13 @@
     <option name="WARNING_ATTRIBUTES">
       <value>
         <option name="BACKGROUND"   value="FFFFC0"/>
-        <option name="EFFECT_COLOR" value="f7e64d"/>
+        <option name="EFFECT_COLOR" value="c79a00"/>
         <option name="EFFECT_TYPE"  value="4"/>
       </value>
     </option>
     <option name="WEAK_WARNING_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="f7e64d"/>
+        <option name="EFFECT_COLOR" value="c79a00"/>
         <option name="EFFECT_TYPE"  value="0"/>
       </value>
     </option>
@@ -335,18 +335,18 @@
     </option>
     <option name="DEPRECATED_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="bdbcb9"/>
+        <option name="EFFECT_COLOR" value="757267"/>
         <option name="EFFECT_TYPE"  value="3"/>
       </value>
     </option>
     <option name="UNUSED_SYMBOL_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND"   value="bdbcb9"/>
+        <option name="FOREGROUND"   value="8a877a"/>
       </value>
     </option>
     <option name="NOT_USED_ELEMENT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND"   value="bdbcb9"/>
+        <option name="FOREGROUND"   value="8a877a"/>
       </value>
     </option>
     <option name="WRONG_REFERENCES_ATTRIBUTES">
@@ -445,28 +445,28 @@
     </option>
     <option name="BREADCRUMBS_INACTIVE">
       <value>
-        <option name="FOREGROUND" value="bdbcb9"/>
+        <option name="FOREGROUND" value="757267"/>
       </value>
     </option>
 
     <!-- ── Inlay hints ── -->
     <option name="INLAY_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="a8a8a8"/>
+        <option name="FOREGROUND" value="757267"/>
         <option name="BACKGROUND" value="f0eee4"/>
       </value>
     </option>
     <option name="INLAY_TEXT_WITHOUT_BACKGROUND">
       <value>
-        <option name="FOREGROUND" value="a8a8a8"/>
+        <option name="FOREGROUND" value="757267"/>
       </value>
     </option>
 
     <!-- ── Folded text ── -->
     <option name="FOLDED_TEXT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="757267"/>
-        <option name="BACKGROUND" value="c5ccc0"/>
+        <option name="FOREGROUND" value="5f5c52"/>
+        <option name="BACKGROUND" value="e8e6da"/>
       </value>
     </option>
 

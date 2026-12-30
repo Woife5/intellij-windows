@@ -17,6 +17,7 @@
     <option name="CARET_ROW_COLOR"                value="dfdfdf"/>
     <option name="SELECTION_BACKGROUND"           value="000080"/>
     <option name="SELECTION_FOREGROUND"           value="ffffff"/>
+    <option name="SELECTION_BACKGROUND_INACTIVE"  value="606060"/>
     <option name="READONLY_BACKGROUND"            value="c0c0c0"/>
     <option name="READONLY_FRAGMENT_BACKGROUND"   value="c0c0c0"/>
 
@@ -56,17 +57,17 @@
     <option name="FILESTATUS_MERGED"             value="800080"/>
 
     <!-- Scrollbar Mac -->
-    <option name="ScrollBar.Mac.thumbColor"      value="c0c0c0BE"/>
+    <option name="ScrollBar.Mac.thumbColor"      value="808080BE"/>
     <option name="ScrollBar.Mac.thumbBorderColor" value="40404000"/>
-    <option name="ScrollBar.Mac.hoverThumbColor" value="808080BE"/>
+    <option name="ScrollBar.Mac.hoverThumbColor" value="404040BE"/>
     <option name="ScrollBar.Mac.hoverThumbBorderColor" value="40404000"/>
     <option name="ScrollBar.Mac.trackColor"      value="c0c0c000"/>
     <option name="ScrollBar.Mac.hoverTrackColor" value="c0c0c0D0"/>
 
     <!-- Scrollbar Windows/Linux -->
-    <option name="ScrollBar.thumbColor"          value="c0c0c0BE"/>
+    <option name="ScrollBar.thumbColor"          value="808080BE"/>
     <option name="ScrollBar.thumbBorderColor"    value="40404000"/>
-    <option name="ScrollBar.hoverThumbColor"     value="808080BE"/>
+    <option name="ScrollBar.hoverThumbColor"     value="404040BE"/>
     <option name="ScrollBar.hoverThumbBorderColor" value="40404000"/>
     <option name="ScrollBar.trackColor"          value="c0c0c000"/>
     <option name="ScrollBar.hoverTrackColor"     value="c0c0c0D0"/>
@@ -455,7 +456,7 @@
     <!-- ── Inlay hints ── -->
     <option name="INLAY_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="808080"/>
+        <option name="FOREGROUND" value="404040"/>
         <option name="BACKGROUND" value="c0c0c0"/>
       </value>
     </option>
@@ -468,7 +469,7 @@
     <!-- ── Folded text ── -->
     <option name="FOLDED_TEXT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="808080"/>
+        <option name="FOREGROUND" value="404040"/>
         <option name="BACKGROUND" value="dfdfdf"/>
       </value>
     </option>

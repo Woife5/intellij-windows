@@ -32,7 +32,7 @@
     "xpGreen":            "#1e941e",
     "xpMenuBg":           "#FFFFFF",
     "xpMenuBorder":       "#7686de",
-    "xpDisabled":         "#bdbcb9",
+    "xpDisabled":         "#8a877a",
     "xpInfoBg":           "#FFFFE1",
     "xpInfoText":         "#000000",
     "xpWindowText":       "#000000",
@@ -45,7 +45,7 @@
     "xpGitChange":        "#8facf1",
     "xpGitDelete":        "#777a89",
     "xpError":            "#e53227",
-    "xpWarn":             "#f7e64d",
+    "xpWarn":             "#c79a00",
     "xpInfo":             "#ffcc66",
     "xpHint":             "#4bc1fe"
   },
@@ -61,12 +61,15 @@
       "inactiveBackground":           "xpPanelBg",
       "inactiveForeground":           "xpDisabled",
       "borderColor":                  "xpButtonShadow",
-      "separatorColor":               "xpSeparator"
+      "separatorColor":               "xpSeparator",
+      "infoForeground":               "xpButtonDkShadow",
+      "shortcutForeground":           "xpButtonDkShadow"
     },
 
     "Editor": {
       "background":                   "xpWindowBg",
-      "foreground":                   "xpWindowText"
+      "foreground":                   "xpWindowText",
+      "SearchField.background":       "xpWindowBg"
     },
 
     "ActionButton": {
@@ -105,7 +108,9 @@
       "selectionForeground":          "xpSelectionText",
       "disabledBackground":           "xpPanelBg",
       "ArrowButton.background":       "xpButtonFace",
-      "ArrowButton.nonEditableBackground": "xpButtonFace"
+      "ArrowButton.nonEditableBackground": "xpButtonFace",
+      "ArrowButton.iconColor":        "xpActiveBorder",
+      "ArrowButton.disabledIconColor": "xpDisabled"
     },
 
     "Component": {
@@ -115,7 +120,8 @@
       "errorFocusColor":              "xpError",
       "inactiveErrorFocusColor":      "#eb7c63",
       "warningFocusColor":            "xpWarn",
-      "inactiveWarningFocusColor":    "#ffcc66"
+      "inactiveWarningFocusColor":    "#ffcc66",
+      "infoForeground":               "xpButtonDkShadow"
     },
 
     "EditorPane": {
@@ -155,7 +161,12 @@
       "Dropdown.background":          "xpSelection",
       "Dropdown.foreground":          "xpSelectionText",
       "Dropdown.hoverBackground":     "xpActiveBorder",
-      "Icon.hoverBackground":         "xpActiveBorder"
+      "Icon.hoverBackground":         "xpActiveBorder",
+      "Dropdown.pressedBackground":   "xpActiveBorder",
+      "Dropdown.transparentHoverBackground": "#ffffff33",
+      "Icon.background":              "xpBluePrimary",
+      "Icon.pressedBackground":       "xpActiveBorder",
+      "separatorColor":               "xpInactiveBorder"
     },
 
     "Menu": {
@@ -165,6 +176,13 @@
       "selectionForeground":          "xpSelectionText",
       "borderColor":                  "xpMenuBorder",
       "separatorColor":               "xpSeparator"
+    },
+
+    "MainMenu": {
+      "background":                   "xpBluePrimary",
+      "foreground":                   "xpTitleText",
+      "selectionBackground":          "xpSelection",
+      "selectionForeground":          "xpSelectionText"
     },
 
     "MenuBar": {
@@ -194,12 +212,16 @@
       "errorBackground":              "#FFECEC",
       "errorForeground":              "xpWindowText",
       "errorBorderColor":             "xpError",
-      "warningBackground":            "#FFFAE3",
-      "warningForeground":            "xpWindowText",
-      "warningBorderColor":           "xpWarn",
-      "informativeBackground":        "#E8F4FD",
-      "informativeForeground":        "xpWindowText",
-      "informativeBorderColor":       "xpHint"
+      "linkForeground":               "xpBluePrimary",
+      "ToolWindow.errorBackground":   "#FFECEC",
+      "ToolWindow.errorForeground":   "xpWindowText",
+      "ToolWindow.errorBorderColor":  "xpError",
+      "ToolWindow.warningBackground": "#FFFAE3",
+      "ToolWindow.warningForeground": "xpWindowText",
+      "ToolWindow.warningBorderColor": "xpWarn",
+      "ToolWindow.informativeBackground": "#E8F4FD",
+      "ToolWindow.informativeForeground": "xpWindowText",
+      "ToolWindow.informativeBorderColor": "xpHint"
     },
 
     "Panel": {
@@ -224,12 +246,13 @@
     },
 
     "Popup": {
+      "separatorForeground":         "xpDisabled",
       "background":                   "xpMenuBg",
       "foreground":                   "xpWindowText",
       "borderColor":                  "xpMenuBorder",
-      "Header.background":            "xpPanelBg",
-      "Header.foreground":            "xpWindowText",
-      "Toolbar.background":           "xpPanelBg"
+      "Toolbar.background":           "xpPanelBg",
+      "Header.activeBackground":      "xpPanelBg",
+      "Header.inactiveBackground":    "xpPanelBg"
     },
 
     "ProgressBar": {
@@ -259,17 +282,19 @@
       "Header.background":            "xpPanelBg",
       "Tab.selectedBackground":       "xpWindowBg",
       "Tab.selectedForeground":       "xpWindowText",
-      "List.selectionBackground":     "xpHighlight",
-      "List.selectionForeground":     "xpWindowText"
+      "SearchField.background":       "xpWindowBg",
+      "List.settingsBackground":      "xpMenuBg"
     },
 
     "List": {
       "background":                   "xpWindowBg",
       "foreground":                   "xpWindowText",
-      "selectionBackground":          "xpHighlight",
-      "selectionForeground":          "xpWindowText",
+      "selectionBackground":          "xpSelection",
+      "selectionForeground":          "xpSelectionText",
       "selectionInactiveBackground":  "xpHighlight",
-      "selectionInactiveForeground":  "xpWindowText"
+      "selectionInactiveForeground":  "xpWindowText",
+      "hoverBackground":              "#e3effb",
+      "hoverInactiveBackground":      "#e3effb"
     },
 
     "Separator": {
@@ -291,17 +316,26 @@
       "foreground":                   "xpWindowText",
       "hoverColor":                   "xpHighlight",
       "underlineColor":               "xpBluePrimary",
-      "contentAreaColor":             "xpButtonShadow"
+      "contentAreaColor":             "xpPanelBg"
     },
 
+    "Label.disabledText": "xpDisabled",
+    "Button.disabledText": "xpDisabled",
+    "textInactiveText": "xpDisabled",
+
     "Table": {
+      "lightSelectionBackground":    "#e3effb",
       "background":                   "xpWindowBg",
       "foreground":                   "xpWindowText",
       "selectionBackground":          "xpSelection",
       "selectionForeground":          "xpSelectionText",
       "stripeColor":                  "#F5F2EC",
       "sortIconColor":                "xpWindowText",
-      "gridColor":                    "xpSeparator"
+      "gridColor":                    "xpSeparator",
+      "selectionInactiveBackground":  "xpHighlight",
+      "selectionInactiveForeground":  "xpWindowText",
+      "hoverBackground":              "#e3effb",
+      "hoverInactiveBackground":      "#e3effb"
     },
 
     "TextField": {
@@ -339,14 +373,15 @@
     "ToolWindow": {
       "background":                   "xpPanelBg",
       "Button.hoverBackground":       "xpHighlight",
-      "Button.selectedBackground":    "xpHighlight",
+      "Button.selectedBackground":    "xpSelection",
       "Header.background":            "xpPanelBg",
       "Header.borderColor":           "xpSeparator",
       "Header.inactiveBackground":    "xpPanelBg",
       "HeaderTab.underlineColor":     "xpBluePrimary",
       "HeaderTab.inactiveUnderlineColor": "xpButtonShadow",
       "HeaderTab.selectedInactiveBackground": "xpHighlight",
-      "HeaderTab.hoverBackground":    "xpHighlight"
+      "HeaderTab.hoverBackground":    "xpHighlight",
+      "Button.selectedForeground":    "xpSelectionText"
     },
 
     "Tree": {
@@ -357,21 +392,28 @@
       "selectionInactiveBackground":  "xpHighlight",
       "rowHeight":                    22,
       "hash":                         "xpButtonShadow",
-      "modifiedItemForeground":       "xpBluePrimary"
+      "modifiedItemForeground":       "xpBluePrimary",
+      "hoverBackground":              "#e3effb",
+      "hoverInactiveBackground":      "#e3effb"
     },
 
     "VersionControl": {
-      "FileHistory.Commit.selectedBackground": "xpSelection",
-      "Log.Commit.currentBranchBackground":    "xpHighlight",
+      "Log.Commit.currentBranchBackground":    "#e4ecf4",
       "RefLabel.backgroundBase":               "xpBlueText",
-      "RefLabel.backgroundBrightness":         0.1
+      "RefLabel.backgroundBrightness":         0.1,
+      "FileHistory.Commit.selectedBranchBackground": "#e4ecf4",
+      "Log.Commit.selectionBackground":        "xpSelection",
+      "Log.Commit.selectionForeground":        "xpSelectionText"
     },
 
     "RunWidget": {
       "foreground":                   "xpSelectionText",
       "runningBackground":            "xpGreen",
       "hoverBackground":              "xpActiveBorder",
-      "pressedBackground":            "xpActiveBorder"
+      "pressedBackground":            "xpActiveBorder",
+      "iconColor":                    "xpSelectionText",
+      "runIconColor":                 "#9df09d",
+      "runningIconColor":             "xpSelectionText"
     },
 
     "RecentProject": {
@@ -405,6 +447,80 @@
       "Projects.background":          "xpWindowBg",
       "Projects.selectionBackground": "xpSelection",
       "Projects.selectionForeground": "xpSelectionText"
+    },
+
+    "CompletionPopup": {
+      "matchForeground":             "xpBluePrimary"
+    },
+
+    "Banner": {
+      "errorBackground":             "#FFECEC",
+      "errorBorderColor":            "xpError",
+      "warningBackground":           "#FFFAE3",
+      "warningBorderColor":          "xpWarn",
+      "successBackground":           "#E6F5E4",
+      "successBorderColor":          "xpGreen",
+      "infoBackground":              "#E8F4FD",
+      "infoBorderColor":             "xpHint"
+    },
+
+    "CheckBoxMenuItem": {
+      "background":                  "xpMenuBg",
+      "selectionBackground":         "xpSelection",
+      "selectionForeground":         "xpSelectionText"
+    },
+
+    "RadioButtonMenuItem": {
+      "background":                  "xpMenuBg",
+      "selectionBackground":         "xpSelection",
+      "selectionForeground":         "xpSelectionText"
+    },
+
+    "PopupMenu": {
+      "background":                  "xpMenuBg"
+    },
+
+    "FormattedTextField": {
+      "background":                  "xpWindowBg"
+    },
+
+    "PasswordField": {
+      "background":                  "xpWindowBg"
+    },
+
+    "SearchMatch": {
+      "startBackground":             "#ffe680",
+      "endBackground":               "#ffe680"
+    },
+
+    "SegmentedButton": {
+      "selectedButtonColor":         "xpHighlight",
+      "focusedSelectedButtonColor":  "xpHighlight",
+      "selectedStartBorderColor":    "xpSelection",
+      "selectedEndBorderColor":      "xpSelection"
+    },
+
+    "ToggleButton": {
+      "onBackground":                "xpGreen",
+      "onForeground":                "xpSelectionText",
+      "offBackground":               "xpButtonFace",
+      "offForeground":               "xpWindowText",
+      "borderColor":                 "xpButtonDkShadow",
+      "buttonColor":                 "xpWindowBg"
+    }
+  },
+
+  "icons": {
+    "ColorPalette": {
+      "Checkbox.Background.Default":  "#ffffff",
+      "Checkbox.Border.Default":      "#1c5180",
+      "Checkbox.Foreground.Selected": "#21a121",
+      "Checkbox.Background.Selected": "#ffffff",
+      "Checkbox.Border.Selected":     "#1c5180",
+      "Checkbox.Focus.Wide":          "#316ac5",
+      "Checkbox.Foreground.Disabled": "#8a877a",
+      "Checkbox.Background.Disabled": "#f0eee4",
+      "Checkbox.Border.Disabled":     "#aca899"
     }
   }
 }
